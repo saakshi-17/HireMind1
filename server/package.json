@@ -1,5 +1,5 @@
 {
-  "name": "resumeforge-server",
+  "name": "-server",
   "version": "1.0.0",
   "description": "ResumeForge AI Backend",
   "main": "index.js",

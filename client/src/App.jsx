@@ -75,7 +75,7 @@ function App() {
 
       {/* HEADER */}
       <div className="header">
-        <h1>⚡ ResumeForge AI</h1>
+        <h1>⚡ HireMind </h1>
         <p>Transform your experience into a professional resume — powered by AI</p>
       </div>
 
